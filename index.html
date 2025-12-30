@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Cumpleaños Cristian 🎂</title>
+    <link rel="stylesheet" href="estilos/estilo.css">
+</head>
+<body>
+
+<!-- Globos -->
+<div class="globos">
+    <div class="globo"></div>
+    <div class="globo"></div>
+    <div class="globo"></div>
+    <div class="globo"></div>
+</div>
+
+<!-- Tarjeta -->
+<div class="card">
+
+    <!-- Imagen principal -->
+    <img src="galeria/WhatsApp Image 2025-12-29 at 21.01.58.jpeg" alt="Cristian" class="foto">
+
+    <h1>🎉 ¡Feliz Cumpleaños! 🎉</h1>
+    <h2 id="nombre"></h2>
+    <p class="edad">🎂 17 años 🎂</p>
+
+    <!-- Texto animado -->
+    <p id="texto-escritura" class="mensaje"></p>
+
+    <!-- Galería -->
+    <h3 class="titulo-galeria">📸 Momentos Especiales</h3>
+    <div class="galeria">
+        <img src="galeria/WhatsApp Image 2025-12-29 at 20.42.45.jpeg" alt="Recuerdo 1">
+        <img src="galeria/WhatsApp Image 2025-12-29 at 20.42.44(1).jpeg" alt="Recuerdo 2">
+        <img src="galeria/WhatsApp Image 2025-12-29 at 20.49.29.jpeg" alt="Recuerdo 3">
+        <img src="galeria/WhatsApp Image 2025-12-29 at 20.42.46.jpeg" alt="Recuerdo 4">
+        <img src="galeria/WhatsApp Image 2025-12-29 at 20.49.29(2).jpeg" alt="Recuerdo 1">
+        <img src="galeria/WhatsApp Image 2025-12-29 at 20.49.30(2).jpeg" alt="Recuerdo 1">
+        <img src="galeria/WhatsApp Image 2025-12-29 at 20.49.30.jpeg" alt="Recuerdo 2">
+        <img src="galeria/WhatsApp Image 2025-12-29 at 20.49.29(1).jpeg" alt="Recuerdo 3">
+        <img src="galeria/WhatsApp Image 2025-12-29 at 20.49.30(1).jpeg" alt="Recuerdo 4">
+        <img src="galeria/WhatsApp Image 2025-12-29 at 20.42.44.jpeg" alt="Recuerdo 1">
+        <img src="galeria/WhatsApp Image 2025-12-29 at 20.42.47.jpeg" alt="Recuerdo 2">
+        <img src="galeria/WhatsApp Image 2025-12-29 at 21.02.01.jpeg" alt="Recuerdo 2">
+    </div>
+
+    <!-- Firma -->
+    <p class="firma">
+        Con todo mi amor,<br>
+        <strong>Tu hermano 💙</strong>
+    </p>
+
+    <!-- Botón -->
+    <button onclick="iniciarCelebracion()">🎁 Iniciar celebración</button>
+
+    <!-- Confeti -->
+    <canvas id="confetti"></canvas>
+</div>
+
+<!-- Música -->
+<audio id="musica" src="musica/serenata-del-ro.mp3"></audio>
+
+<!-- Modal con slider -->
+<div id="modal" class="modal">
+    <span class="cerrar">&times;</span>
+    <button class="nav prev">&#10094;</button>
+    <img class="modal-img" id="imgModal">
+    <button class="nav next">&#10095;</button>
+</div>
+
+<script src="javaScript/script.js"></script>
+</body>
+</html>
